@@ -1,0 +1,491 @@
+property,network,proved margin,readings,way,largest change,smallest margin,alarms lost
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,double,0,10.9482,0
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,"single, 8 lanes",3.16491e-06,10.9482,0
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,"half, one by one",0.0826225,10.8945,0
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,"half, one by one, fused",0.0774131,10.918,0
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,"half, 8 lanes, fused",0.0350373,10.9648,0
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,"half, 32 lanes, fused",0.0258139,10.9531,0
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,"half, tree",0.0255317,10.9492,0
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,"half, sums in single",0.01406,10.9492,0
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,"single, numpy, all together",1.13852e-05,10.9482,0
+bottomFlaskTempRisingAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,8.83402,200,"single, numpy, one at a time",2.51367e-06,10.9482,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,double,0,2.07291,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,"single, 8 lanes",8.8269e-06,2.07292,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,"half, one by one",0.0666212,2.08252,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,"half, one by one, fused",0.084417,2.07715,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,"half, 8 lanes, fused",0.0232984,2.06006,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,"half, 32 lanes, fused",0.0387183,2.04248,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,"half, tree",0.0285577,2.05518,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,"half, sums in single",0.0204878,2.07617,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,"single, numpy, all together",1.83451e-05,2.07291,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.05958,200,"single, numpy, one at a time",6.13588e-06,2.07291,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,double,0,11.4426,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,"single, 8 lanes",3.55481e-06,11.4426,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,"half, one by one",0.04098,11.4062,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,"half, one by one, fused",0.0257499,11.4258,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,"half, 8 lanes, fused",0.0196776,11.4297,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,"half, 32 lanes, fused",0.0183437,11.4297,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,"half, tree",0.0175044,11.4414,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,"half, sums in single",0.00757902,11.4414,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,"single, numpy, all together",1.0056e-05,11.4426,0
+bottomFlaskTempRisingAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,11.4335,200,"single, numpy, one at a time",2.40244e-06,11.4426,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,double,0,0.318711,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,"single, 8 lanes",1.70359e-06,0.318711,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,"half, one by one",0.0211668,0.300659,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,"half, one by one, fused",0.0232296,0.297058,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,"half, 8 lanes, fused",0.0082755,0.3125,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,"half, 32 lanes, fused",0.00830032,0.318665,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,"half, tree",0.00830558,0.317993,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,"half, sums in single",0.00306111,0.317078,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,"single, numpy, all together",5.26318e-06,0.318709,0
+bottomFlaskTempRisingAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.317048,200,"single, numpy, one at a time",1.65601e-06,0.31871,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,double,0,6.24224,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,"single, 8 lanes",1.02186e-05,6.24224,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,"half, one by one",0.235801,6.27148,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,"half, one by one, fused",0.201534,6.19727,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,"half, 8 lanes, fused",0.103644,6.22852,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,"half, 32 lanes, fused",0.0752433,6.23633,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,"half, tree",0.0529426,6.23438,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,"half, sums in single",0.0311983,6.27344,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,"single, numpy, all together",2.49603e-05,6.24223,0
+bottomFlaskTempRisingAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.10496,200,"single, numpy, one at a time",1.03599e-05,6.24223,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,double,0,0.878109,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,"single, 8 lanes",1.24497e-05,0.878113,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,"half, one by one",0.10672,0.77655,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,"half, one by one, fused",0.134129,0.755676,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,"half, 8 lanes, fused",0.0711232,0.816589,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,"half, 32 lanes, fused",0.0539253,0.828064,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,"half, tree",0.113582,0.772888,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,"half, sums in single",0.0157594,0.872955,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,"single, numpy, all together",2.0442e-05,0.878105,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.868908,200,"single, numpy, one at a time",8.76392e-06,0.878112,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,double,0,7.17268,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,"single, 8 lanes",1.4498e-05,7.17268,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,"half, one by one",0.153312,7.14258,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,"half, one by one, fused",0.159737,7.19727,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,"half, 8 lanes, fused",0.0908285,7.0957,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,"half, 32 lanes, fused",0.0432739,7.13672,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,"half, tree",0.0750394,7.10547,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,"half, sums in single",0.026228,7.18164,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,"single, numpy, all together",3.18382e-05,7.17267,0
+bottomFlaskTempRisingAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,7.16265,200,"single, numpy, one at a time",9.72038e-06,7.17268,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,double,0,0.832705,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,"single, 8 lanes",3.66692e-06,0.832706,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,"half, one by one",0.0177593,0.850464,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,"half, one by one, fused",0.00948181,0.823364,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,"half, 8 lanes, fused",0.00594177,0.826904,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,"half, 32 lanes, fused",0.00420951,0.836914,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,"half, tree",0.0149517,0.847656,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,"half, sums in single",0.000913607,0.833618,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,"single, numpy, all together",8.93593e-06,0.832701,0
+bottomFlaskTempRisingAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.832607,200,"single, numpy, one at a time",3.37126e-06,0.832704,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,double,0,0.825987,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,"single, 8 lanes",2.34546e-06,0.825987,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,"half, one by one",0.0706346,0.843506,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,"half, one by one, fused",0.0642543,0.836914,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,"half, 8 lanes, fused",0.0206439,0.820312,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,"half, 32 lanes, fused",0.0203006,0.813477,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,"half, tree",0.0245652,0.807617,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,"half, sums in single",0.0145039,0.818359,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,"single, numpy, all together",1.31852e-05,0.825994,0
+bottomFlaskTempTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.7996,200,"single, numpy, one at a time",2.17541e-06,0.825987,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,double,0,0.264917,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,"single, 8 lanes",6.41931e-07,0.264917,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,"half, one by one",0.0211754,0.246033,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,"half, one by one, fused",0.0176418,0.24939,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,"half, 8 lanes, fused",0.00482443,0.262207,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,"half, 32 lanes, fused",0.0043438,0.262299,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,"half, tree",0.00573202,0.263062,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,"half, sums in single",0.00227448,0.264801,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,"single, numpy, all together",2.86109e-06,0.264915,0
+bottomFlaskTempTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.263169,200,"single, numpy, one at a time",8.31721e-07,0.264916,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,double,0,4.10234,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,"single, 8 lanes",4.85878e-06,4.10234,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,"half, one by one",0.125288,4.00879,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,"half, one by one, fused",0.123802,4.00195,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,"half, 8 lanes, fused",0.0353613,4.0918,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,"half, 32 lanes, fused",0.0249525,4.08789,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,"half, tree",0.0307754,4.08203,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,"half, sums in single",0.0184663,4.09473,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,"single, numpy, all together",2.07265e-05,4.10234,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,4.07186,200,"single, numpy, one at a time",4.86785e-06,4.10234,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,double,0,0.601547,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,"single, 8 lanes",3.69021e-06,0.601549,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,"half, one by one",0.0655476,0.545654,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,"half, one by one, fused",0.0621354,0.544922,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,"half, 8 lanes, fused",0.029299,0.587402,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,"half, 32 lanes, fused",0.0265999,0.593018,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,"half, tree",0.0307421,0.595947,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,"half, sums in single",0.0147259,0.593994,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,"single, numpy, all together",1.46806e-05,0.601547,0
+bottomFlaskTempTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,0.577418,200,"single, numpy, one at a time",3.50816e-06,0.601546,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,double,0,0.125438,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,"single, 8 lanes",2.7467e-06,0.125438,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,"half, one by one",0.0396007,0.165039,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,"half, one by one, fused",0.0356945,0.161133,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,"half, 8 lanes, fused",0.0142101,0.139648,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,"half, 32 lanes, fused",0.012257,0.137695,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,"half, tree",0.00444448,0.129883,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,"half, sums in single",0.00444448,0.129883,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,"single, numpy, all together",5.32007e-06,0.125439,0
+bottomFlaskTempTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.125384,200,"single, numpy, one at a time",2.2825e-06,0.125439,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,double,0,2.6213,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,"single, 8 lanes",8.4247e-07,2.6213,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,"half, one by one",0.00861152,2.61719,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,"half, one by one, fused",0.0149052,2.6123,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,"half, 8 lanes, fused",0.0114414,2.62402,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,"half, 32 lanes, fused",0.00920531,2.62598,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,"half, tree",0.00942333,2.625,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,"half, sums in single",0.00710225,2.625,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,"single, numpy, all together",1.83757e-06,2.6213,0
+middleMantleHeatingTimeContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,2.61076,200,"single, numpy, one at a time",8.82675e-07,2.6213,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,double,0,8.24362,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,"single, 8 lanes",2.41371e-06,8.24362,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,"half, one by one",0.0490637,8.26562,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,"half, one by one, fused",0.0568762,8.27344,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,"half, 8 lanes, fused",0.0116475,8.24219,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,"half, 32 lanes, fused",0.0104477,8.24219,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,"half, tree",0.00956126,8.24609,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,"half, sums in single",0.00675223,8.24219,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,"single, numpy, all together",7.90198e-06,8.24362,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_greatEps,experimentABSMAX_4meas_LR1e-2,6.62126,200,"single, numpy, one at a time",2.21495e-06,8.24362,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,double,0,8.72097,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,"single, 8 lanes",2.38556e-06,8.72097,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,"half, one by one",0.0402902,8.72656,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,"half, one by one, fused",0.0347424,8.73047,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,"half, 8 lanes, fused",0.0111024,8.71484,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,"half, 32 lanes, fused",0.0108918,8.71484,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,"half, tree",0.00673735,8.71875,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,"half, sums in single",0.00435819,8.72266,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,"single, numpy, all together",8.16331e-06,8.72097,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,8.71145,200,"single, numpy, one at a time",2.6337e-06,8.72097,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,double,0,4.34263,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,"single, 8 lanes",8.01334e-07,4.34263,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,"half, one by one",0.0115107,4.33203,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,"half, one by one, fused",0.0136552,4.33008,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,"half, 8 lanes, fused",0.00441039,4.3418,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,"half, 32 lanes, fused",0.0022489,4.3418,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,"half, tree",0.0031134,4.3418,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,"half, sums in single",0.00249846,4.34375,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,"single, numpy, all together",2.94917e-06,4.34263,0
+middleMantleHeatingTimeContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.34043,200,"single, numpy, one at a time",5.46695e-07,4.34263,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,double,0,0.985794,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,"single, 8 lanes",1.40065e-06,0.985794,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,"half, one by one",0.0235374,0.992188,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,"half, one by one, fused",0.023391,0.98999,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,"half, 8 lanes, fused",0.0120265,0.983643,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,"half, 32 lanes, fused",0.00987185,0.982422,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,"half, tree",0.0139694,0.977295,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,"half, sums in single",0.00488288,0.984375,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,"single, numpy, all together",4.89735e-06,0.985794,0
+middleMantleHeatingTimeContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.972355,200,"single, numpy, one at a time",1.76202e-06,0.985794,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,double,0,0.19892,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,"single, 8 lanes",1.35231e-06,0.19892,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,"half, one by one",0.00689049,0.205811,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,"half, one by one, fused",0.00322838,0.202148,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,"half, 8 lanes, fused",0.00566978,0.20459,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,"half, 32 lanes, fused",0.000787614,0.198242,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,"half, tree",0.000543473,0.198486,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,"half, sums in single",0.000786972,0.199707,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,"single, numpy, all together",1.67745e-06,0.198921,0
+middleMantleHeatingTimeContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.19881,200,"single, numpy, one at a time",1.11208e-06,0.19892,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,double,0,12.8599,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,"single, 8 lanes",2.18121e-06,12.8599,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,"half, one by one",0.0220549,12.8477,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,"half, one by one, fused",0.0223059,12.8477,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,"half, 8 lanes, fused",0.0102155,12.8594,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,"half, 32 lanes, fused",0.0109411,12.8555,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,"half, tree",0.0129305,12.8594,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,"half, sums in single",0.00598442,12.8633,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,"single, numpy, all together",6.97929e-06,12.8599,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,12.8461,200,"single, numpy, one at a time",2.57163e-06,12.8599,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,double,0,8.02349,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,"single, 8 lanes",9.9509e-07,8.02349,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,"half, one by one",0.0155686,8.02148,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,"half, one by one, fused",0.0166621,8.02148,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,"half, 8 lanes, fused",0.0113758,8.02539,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,"half, 32 lanes, fused",0.00793242,8.02148,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,"half, tree",0.00726546,8.02148,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,"half, sums in single",0.00364207,8.02344,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,"single, numpy, all together",4.1606e-06,8.02349,0
+pressureContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,8.02005,200,"single, numpy, one at a time",1.18581e-06,8.02349,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,double,0,11.7853,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,"single, 8 lanes",1.44796e-06,11.7853,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,"half, one by one",0.0154962,11.7773,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,"half, one by one, fused",0.018294,11.7734,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,"half, 8 lanes, fused",0.0116081,11.7852,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,"half, 32 lanes, fused",0.0110922,11.7812,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,"half, tree",0.00965846,11.7812,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,"half, sums in single",0.00663256,11.7852,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,"single, numpy, all together",7.23186e-06,11.7853,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,11.7695,200,"single, numpy, one at a time",2.4586e-06,11.7853,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,double,0,4.43656,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,"single, 8 lanes",6.00246e-07,4.43656,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,"half, one by one",0.0205422,4.41797,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,"half, one by one, fused",0.0181308,4.41992,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,"half, 8 lanes, fused",0.00382244,4.43359,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,"half, 32 lanes, fused",0.00237364,4.4375,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,"half, tree",0.00324694,4.4375,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,"half, sums in single",0.00199485,4.4375,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,"single, numpy, all together",2.73761e-06,4.43656,0
+pressureContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,4.43262,200,"single, numpy, one at a time",5.47244e-07,4.43656,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,double,0,6.81012,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,"single, 8 lanes",1.24244e-05,6.81013,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,"half, one by one",0.0958605,6.82031,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,"half, one by one, fused",0.098883,6.83789,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,"half, 8 lanes, fused",0.0560833,6.79688,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,"half, 32 lanes, fused",0.0428508,6.82422,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,"half, tree",0.0378189,6.7832,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,"half, sums in single",0.0171982,6.8125,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,"single, numpy, all together",1.92605e-05,6.81012,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,6.77767,200,"single, numpy, one at a time",5.56524e-06,6.81012,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,double,0,3.20525,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,"single, 8 lanes",6.64185e-06,3.20525,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,"half, one by one",0.16316,3.05371,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,"half, one by one, fused",0.121253,3.08691,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,"half, 8 lanes, fused",0.0494956,3.1875,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,"half, 32 lanes, fused",0.0342036,3.19238,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,"half, tree",0.0365552,3.17773,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,"half, sums in single",0.0125433,3.2041,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,"single, numpy, all together",3.18517e-05,3.20525,0
+pressureContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.18195,200,"single, numpy, one at a time",7.76538e-06,3.20525,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,double,0,5.75939,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,"single, 8 lanes",1.95279e-06,5.75939,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,"half, one by one",0.0412425,5.71826,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,"half, one by one, fused",0.03343,5.72607,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,"half, 8 lanes, fused",0.00330056,5.7627,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,"half, 32 lanes, fused",0.00657452,5.75293,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,"half, tree",0.00169171,5.75781,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,"half, sums in single",0.0023082,5.76074,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,"single, numpy, all together",4.30036e-06,5.75939,0
+pressureContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,5.75932,200,"single, numpy, one at a time",2.41115e-06,5.75939,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,double,0,0.419682,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,"single, 8 lanes",1.8472e-06,0.419682,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,"half, one by one",0.0278664,0.411499,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,"half, one by one, fused",0.0137133,0.416626,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,"half, 8 lanes, fused",0.0121067,0.422485,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,"half, 32 lanes, fused",0.0121105,0.421997,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,"half, tree",0.0139121,0.433594,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,"half, sums in single",0.00800204,0.418213,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,"single, numpy, all together",5.36633e-06,0.419684,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.383887,200,"single, numpy, one at a time",2.09403e-06,0.419682,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,double,0,5.49208,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,"single, 8 lanes",9.48845e-07,5.49208,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,"half, one by one",0.0307222,5.50391,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,"half, one by one, fused",0.0327271,5.50586,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,"half, 8 lanes, fused",0.00396793,5.49219,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,"half, 32 lanes, fused",0.00428668,5.49219,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,"half, tree",0.00372348,5.49219,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,"half, sums in single",0.0031623,5.49219,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,"single, numpy, all together",4.16945e-06,5.49208,0
+pressurePositivityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,5.47841,200,"single, numpy, one at a time",6.88948e-07,5.49208,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,double,0,5.03966,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,"single, 8 lanes",1.93457e-06,5.03966,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,"half, one by one",0.0298197,5.01953,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,"half, one by one, fused",0.0433423,5.01367,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,"half, 8 lanes, fused",0.0101392,5.03906,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,"half, 32 lanes, fused",0.0118081,5.03711,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,"half, tree",0.0185376,5.02539,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,"half, sums in single",0.00721142,5.03906,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,"single, numpy, all together",3.37612e-06,5.03966,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,4.98537,200,"single, numpy, one at a time",2.50491e-06,5.03966,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,double,0,3.11176,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,"single, 8 lanes",2.17749e-06,3.11176,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,"half, one by one",0.0140314,3.11523,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,"half, one by one, fused",0.0130864,3.10938,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,"half, 8 lanes, fused",0.00942613,3.10645,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,"half, 32 lanes, fused",0.0137337,3.10254,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,"half, tree",0.0158361,3.10352,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,"half, sums in single",0.00856771,3.10645,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,"single, numpy, all together",4.69077e-06,3.11176,0
+pressurePositivityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_doubled_LR0.5e-2,3.05135,200,"single, numpy, one at a time",2.03576e-06,3.11176,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,double,0,1.37099,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,"single, 8 lanes",3.00893e-06,1.371,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,"half, one by one",0.0348139,1.35181,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,"half, one by one, fused",0.0354189,1.34937,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,"half, 8 lanes, fused",0.0152549,1.36694,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,"half, 32 lanes, fused",0.017308,1.36011,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,"half, tree",0.0179325,1.35962,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,"half, sums in single",0.014428,1.37109,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,"single, numpy, all together",8.40108e-06,1.371,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.32207,200,"single, numpy, one at a time",3.40861e-06,1.371,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,double,0,6.74749,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,"single, 8 lanes",1.12167e-06,6.74749,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,"half, one by one",0.0179977,6.73828,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,"half, one by one, fused",0.0191411,6.73242,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,"half, 8 lanes, fused",0.00802263,6.74414,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,"half, 32 lanes, fused",0.00561541,6.74609,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,"half, tree",0.00641466,6.74805,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,"half, sums in single",0.00311653,6.74805,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,"single, numpy, all together",4.75937e-06,6.74749,0
+pressurePositivityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,6.72618,200,"single, numpy, one at a time",1.24726e-06,6.74749,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,double,0,11.5326,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,"single, 8 lanes",3.54601e-06,11.5326,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,"half, one by one",0.0045567,11.5371,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,"half, one by one, fused",0.0162755,11.5488,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,"half, 8 lanes, fused",0.0104161,11.543,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,"half, 32 lanes, fused",0.00065045,11.5332,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,"half, tree",0.0045567,11.5371,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,"half, sums in single",0.00650983,11.5391,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,"single, numpy, all together",8.81971e-06,11.5326,0
+pressurePositivityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,11.5325,200,"single, numpy, one at a time",2.95453e-06,11.5326,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,double,0,2.93291,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,"single, 8 lanes",3.54549e-07,2.93291,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,"half, one by one",0.0182627,2.95117,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,"half, one by one, fused",0.0163096,2.94922,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,"half, 8 lanes, fused",0.00166118,2.93457,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,"half, 32 lanes, fused",0.000684616,2.93359,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,"half, tree",0.00224507,2.93066,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,"half, sums in single",0.00166118,2.93457,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,"single, numpy, all together",7.12177e-07,2.93291,0
+reactorLevelNonNegativityAnomaly01_greatEps,experiment01_4meas_doubled_LR0.5e-2,2.93291,1,"single, numpy, one at a time",7.12177e-07,2.93291,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,double,0,2.63218,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,"single, 8 lanes",1.51444e-06,2.63218,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,"half, one by one",0.0191879,2.65137,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,"half, one by one, fused",0.0143051,2.64648,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,"half, 8 lanes, fused",0.010109,2.62207,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,"half, 32 lanes, fused",0.00229648,2.62988,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,"half, tree",0.00356289,2.63574,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,"half, sums in single",0.000633204,2.63281,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,"single, numpy, all together",4.41558e-07,2.63218,0
+reactorLevelNonNegativityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,2.63218,1,"single, numpy, one at a time",4.41558e-07,2.63218,0
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,double,0,0.00867538,0
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,"single, 8 lanes",6.39369e-07,0.00867602,0
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,"half, one by one",0.0247719,0.0334473,0
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,"half, one by one, fused",0.0241615,0.0328369,0
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,"half, 8 lanes, fused",0.00647812,0.00219727,0
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,"half, 32 lanes, fused",0.00768204,0.0163574,0
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,"half, tree",0.02015,-0.0114746,1
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,"half, sums in single",0.00208359,0.0065918,0
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,"single, numpy, all together",2.01028e-06,0.00867739,0
+reactorLevelNonNegativityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.00867538,1,"single, numpy, one at a time",2.01028e-06,0.00867739,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,double,0,3.96061,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,"single, 8 lanes",8.01034e-07,3.96061,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,"half, one by one",0.00130626,3.96191,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,"half, one by one, fused",0.00228282,3.96289,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,"half, 8 lanes, fused",0.0198609,3.98047,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,"half, 32 lanes, fused",0.0149781,3.97559,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,"half, tree",0.0188844,3.97949,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,"half, sums in single",0.0149781,3.97559,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,"single, numpy, all together",8.57781e-08,3.96061,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,3.96061,1,"single, numpy, one at a time",8.57781e-08,3.96061,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,double,0,4.173,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,"single, 8 lanes",6.1839e-07,4.173,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,"half, one by one",0.0242613,4.19727,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,"half, one by one, fused",0.0457457,4.21875,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,"half, 8 lanes, fused",0.00863633,4.18164,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,"half, 32 lanes, fused",0.00894179,4.16406,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,"half, tree",0.00473008,4.17773,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,"half, sums in single",0.00473008,4.17773,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,"single, numpy, all together",3.35285e-07,4.173,0
+reactorLevelNonNegativityAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,4.173,1,"single, numpy, one at a time",3.35285e-07,4.173,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,double,0,1.23135,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,"single, 8 lanes",1.17817e-06,1.23136,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,"half, one by one",0.00619413,1.23755,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,"half, one by one, fused",0.0313406,1.2627,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,"half, 8 lanes, fused",0.0179129,1.24927,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,"half, 32 lanes, fused",0.00497343,1.23633,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,"half, tree",0.00528048,1.22607,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,"half, sums in single",0.00131132,1.23267,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,"single, numpy, all together",1.33131e-07,1.23135,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,1.23135,1,"single, numpy, one at a time",1.33131e-07,1.23135,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,double,0,3.22976,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,"single, 8 lanes",1.25551e-06,3.22976,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,"half, one by one",0.0475826,3.27734,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,"half, one by one, fused",0.0339107,3.26367,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,"half, 8 lanes, fused",0.0124263,3.24219,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,"half, 32 lanes, fused",0.00222212,3.22754,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,"half, tree",0.00461381,3.23438,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,"half, sums in single",0.00222212,3.22754,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,"single, numpy, all together",2.32839e-06,3.22976,0
+reactorLevelNonNegativityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_doubled_LR0.5e-2,3.22976,1,"single, numpy, one at a time",2.32839e-06,3.22976,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,double,0,0.22023,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,"single, 8 lanes",6.52231e-07,0.220231,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,"half, one by one",0.00486749,0.225098,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,"half, one by one, fused",0.000503603,0.219727,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,"half, 8 lanes, fused",0.00877374,0.229004,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,"half, 32 lanes, fused",0.00291437,0.223145,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,"half, tree",0.00926202,0.229492,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,"half, sums in single",0.00340265,0.223633,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,"single, numpy, all together",5.92627e-07,0.220231,0
+reactorLevelNonNegativityAnomalyUN_greatEps,experimentUN_4meas_LR1e-2,0.22023,1,"single, numpy, one at a time",5.92627e-07,0.220231,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,double,0,0.199195,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,"single, 8 lanes",8.31856e-07,0.199196,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,"half, one by one",0.00148862,0.200684,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,"half, one by one, fused",0.00441831,0.203613,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,"half, 8 lanes, fused",0.010766,0.209961,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,"half, 32 lanes, fused",0.00192935,0.197266,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,"half, tree",0.00930112,0.208496,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,"half, sums in single",0.00295347,0.202148,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,"single, numpy, all together",5.93437e-07,0.199196,0
+reactorLevelNonNegativityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.199195,1,"single, numpy, one at a time",5.93437e-07,0.199196,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,double,0,27.523,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,"single, 8 lanes",9.72639e-07,27.523,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,"half, one by one",0.0151872,27.5078,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,"half, one by one, fused",0.0151872,27.5078,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,"half, 8 lanes, fused",0.000437755,27.5234,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,"half, 32 lanes, fused",0.0160628,27.5391,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,"half, tree",0.00825026,27.5312,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,"half, sums in single",0.00737474,27.5156,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,"single, numpy, all together",9.72639e-07,27.523,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_LR1e-2,27.523,1,"single, numpy, one at a time",9.72639e-07,27.523,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,double,0,10.5482,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,"single, 8 lanes",7.16355e-08,10.5482,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,"half, one by one",0.0143174,10.5625,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,"half, one by one, fused",0.0143174,10.5625,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,"half, 8 lanes, fused",0.00650494,10.5547,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,"half, 32 lanes, fused",0.00130756,10.5469,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,"half, tree",0.00130756,10.5469,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,"half, sums in single",0.00130756,10.5469,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,"single, numpy, all together",4.05202e-07,10.5482,0
+reactorLevelNonNegativitynoAnomalyMINMAX_greatEps,experimentMINMAX_4meas_doubled_LR0.5e-2,10.5482,1,"single, numpy, one at a time",4.05202e-07,10.5482,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,double,0,0.044131,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,"single, 8 lanes",8.62989e-07,0.0441305,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,"half, one by one",0.0113935,0.0393066,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,"half, one by one, fused",0.0103329,0.038208,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,"half, 8 lanes, fused",0.00687796,0.0429688,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,"half, 32 lanes, fused",0.00624247,0.0446777,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,"half, tree",0.00596107,0.0408936,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,"half, sums in single",0.00259473,0.0454407,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,"single, numpy, all together",2.05316e-06,0.0441313,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_LR1e-2,0.0191381,200,"single, numpy, one at a time",8.02975e-07,0.0441303,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,double,0,0.191904,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,"single, 8 lanes",9.85206e-07,0.191904,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,"half, one by one",0.0136543,0.189819,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,"half, one by one, fused",0.014715,0.193787,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,"half, 8 lanes, fused",0.0101494,0.195312,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,"half, 32 lanes, fused",0.00820271,0.192261,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,"half, tree",0.00812324,0.191406,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,"half, sums in single",0.00367461,0.193726,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,"single, numpy, all together",2.56345e-06,0.191905,0
+tempRelationContinuityAnomaly01_smallEps,experiment01_4meas_doubled_LR0.5e-2,0.162425,200,"single, numpy, one at a time",1.01549e-06,0.191904,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,double,0,0.156451,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,"single, 8 lanes",1.81703e-06,0.15645,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,"half, one by one",0.0529342,0.118042,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,"half, one by one, fused",0.0582072,0.11377,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,"half, 8 lanes, fused",0.0150186,0.151245,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,"half, 32 lanes, fused",0.00957043,0.151489,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,"half, tree",0.0142194,0.152405,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,"half, sums in single",0.0070643,0.153931,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,"single, numpy, all together",7.70329e-06,0.156453,0
+tempRelationContinuityAnomalyABSMAX_smallEps,experimentABSMAX_4meas_LR1e-2,0.0827742,200,"single, numpy, one at a time",2.16105e-06,0.15645,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,double,0,0.299605,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,"single, 8 lanes",1.29625e-06,0.299605,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,"half, one by one",0.0231949,0.300446,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,"half, one by one, fused",0.0284505,0.302704,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,"half, 8 lanes, fused",0.00948623,0.29541,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,"half, 32 lanes, fused",0.00845102,0.295349,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,"half, tree",0.00869278,0.294128,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,"half, sums in single",0.00705659,0.296692,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,"single, numpy, all together",3.76827e-06,0.299605,0
+tempRelationContinuityAnomalyMINMAX_smallEps,experimentMINMAX_4meas_LR1e-2,0.270057,200,"single, numpy, one at a time",1.028e-06,0.299605,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,double,0,0.702303,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,"single, 8 lanes",3.35154e-06,0.702304,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,"half, one by one",0.0308446,0.671875,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,"half, one by one, fused",0.0337743,0.668945,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,"half, 8 lanes, fused",0.00545401,0.697266,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,"half, 32 lanes, fused",0.0105878,0.712891,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,"half, tree",0.00985535,0.712158,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,"half, sums in single",0.00607117,0.708374,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,"single, numpy, all together",6.64008e-06,0.702304,0
+tempRelationContinuityAnomalyUN_smallEps,experimentUN_4meas_LR1e-2,0.701701,200,"single, numpy, one at a time",2.60194e-06,0.702304,0

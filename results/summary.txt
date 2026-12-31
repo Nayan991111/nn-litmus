@@ -1,0 +1,37 @@
+Machine: Apple M4, macOS 27.3.1, Python 3.13.7, numpy 2.5.1 (accelerate), Apple clang version 21.0.0 (clang-2100.5.3.3)
+
+140 property files, 7 networks, 245 pairs
+   49 hold trivially: no reading in the region breaks the law
+  127 refuted: a sampled reading breaks the law and raises no alarm
+   49 proved: the margin has a positive lower bound
+   20 open
+
+The 49 proved pairs, 7611 readings, compared with double precision:
+way of computing               largest change proofs with less margin  alarms lost
+single, 8 lanes                       1.4e-05                      0            0
+half, one by one                         0.24                      1            0
+half, one by one, fused                   0.2                      1            0
+half, 8 lanes, fused                      0.1                      0            0
+half, 32 lanes, fused                   0.075                      0            0
+half, tree                               0.11                      1            1
+half, sums in single                    0.031                      0            0
+single, numpy, all together           3.2e-05                      0            0
+single, numpy, one at a time            1e-05                      0            0
+
+Same library, same format, one reading at a time or many together: 7393 of 7611 margins differ, by at most 3.4e-05
+
+The smallest proved margin: reactorLevelNonNegativityAnomalyABSMAX_smallEps
+  network experimentABSMAX_4meas_LR1e-2, a single reading
+  exact rational arithmetic      +0.008675
+  double                         +0.008675  alarm
+  single, 8 lanes                +0.008676  alarm
+  half, one by one               +0.033447  alarm
+  half, one by one, fused        +0.032837  alarm
+  half, 8 lanes, fused           +0.002197  alarm
+  half, 32 lanes, fused          +0.016357  alarm
+  half, tree                     -0.011475  NO ALARM
+  half, sums in single           +0.006592  alarm
+  single, numpy, all together    +0.008677  alarm
+  single, numpy, one at a time   +0.008677  alarm
+
+Fingerprint of the 8 fixed-order columns: a7f126c40ddb9e47
